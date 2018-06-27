@@ -1,9 +1,7 @@
-Welcome to the torchfun wiki!
 
 
-# TorchFun (originally Torchure)
-
-##for those who expect more convenient features from torch
+# TorchFun (originally Torchure) Welcome to the torchfun wiki!
+for those who expect more convenient features from torch
 <!-- ### -- for those who suffer from torch -->
 
 ### Functionality
@@ -52,10 +50,10 @@ Arguements:
 
 Usage:
 
-imshow(batch)
-imshow(batch,title=[a,b,c])
-imshow(batch,title='title')
-imshow(batch,auto_close=False) 
+    imshow(batch)
+    imshow(batch,title=[a,b,c])
+    imshow(batch,title='title')
+    imshow(batch,auto_close=False) 
 
 ### load (function)
 Arguements:
